@@ -1,0 +1,3 @@
+- insert:
+    - id: turn-editor
+      name: 'dsh-turn-editor'
