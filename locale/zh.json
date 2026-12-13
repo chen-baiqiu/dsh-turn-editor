@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "对话编辑",
+    "description": "左侧栏直接入口：像 DeepSeek 手机版一样，对单次提问进行修改或删除（通过分支会话，不动原对话）。"
+  },
+  "type.label": "对话编辑",
+  "guide.title": "对话编辑",
+  "guide.description": "修改或删除单次提问",
+  "header": "本会话的提问",
+  "subtitle": "选择一次提问进行修改或删除。操作会创建一份新的分支会话，原对话保持不变。",
+  "loading": "正在读取会话记录…",
+  "empty": "这个会话还没有提问。",
+  "noSession": "请先选择一个对话会话。",
+  "turn": "第 {n} 次提问",
+  "time": "时间",
+  "edit": "修改",
+  "delete": "删除",
+  "refresh": "刷新",
+  "editing": "编辑中…",
+  "deleting": "创建分支中…",
+  "editHint": "修改这条提问的文字，然后在分支会话中重新提问。",
+  "confirm": "确认修改",
+  "cancel": "取消",
+  "deleteHint": "删除这条提问及其之后的全部对话（在新分支中进行），原对话不受影响。",
+  "confirmDelete": "确认删除",
+  "done": "已创建分支会话并打开。",
+  "error": "操作失败：{message}",
+  "rollback": "回退",
+  "rollbackHint": "回到发出这条提问之前的状态：在新分支会话中打开，不含这条提问及其后的对话。原对话和文件不会被修改。",
+  "confirmRollback": "确认回退",
+  "rollingBack": "回退中…",
+  "rollbackDone": "已回退到该提问之前，并在新分支中打开。"
+}
