@@ -1,0 +1,52 @@
+{
+  "name": "dsh-turn-editor",
+  "version": "1.0.0",
+  "description": "对话编辑：像 DeepSeek 手机版一样，对单次提问进行修改/删除/回退（通过分支会话实现，不动原对话）。左侧栏、标题栏、右侧栏三处入口。",
+  "keywords": ["deepseek", "harness", "dsh", "dsh-plugin", "deepseek-harness", "conversation", "session", "fork", "edit", "对话编辑"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chen-baiqiu/dsh-turn-editor.git"
+  },
+  "homepage": "https://github.com/chen-baiqiu/dsh-turn-editor#readme",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-api-remotes"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
