@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Conversation Editor",
+    "description": "Direct sidebar entry: edit or delete a single question like the DeepSeek mobile app, via forked sessions without touching the original conversation."
+  },
+  "type.label": "Conversation Editor",
+  "guide.title": "Conversation Editor",
+  "guide.description": "Edit or delete a single question",
+  "header": "Questions in this conversation",
+  "subtitle": "Pick a question to edit or delete. Each action creates a new forked session; the original conversation is left untouched.",
+  "loading": "Loading conversation history…",
+  "empty": "This conversation has no questions yet.",
+  "noSession": "Select a conversation first.",
+  "turn": "Question {n}",
+  "time": "Time",
+  "edit": "Edit",
+  "delete": "Delete",
+  "refresh": "Refresh",
+  "editing": "Editing…",
+  "deleting": "Forking…",
+  "editHint": "Edit the text of this question, then resend it in the forked session.",
+  "confirm": "Confirm edit",
+  "cancel": "Cancel",
+  "deleteHint": "Delete this question and everything after it (in a new fork). The original conversation is not affected.",
+  "confirmDelete": "Confirm delete",
+  "done": "Fork created and opened.",
+  "error": "Operation failed: {message}",
+  "rollback": "Rollback",
+  "rollbackHint": "Go back to the state before this question was sent: opened in a new branch without this question and everything after it. The original conversation and files are not modified.",
+  "confirmRollback": "Confirm rollback",
+  "rollingBack": "Rolling back…",
+  "rollbackDone": "Rolled back to before this question and opened in a new branch."
+}
